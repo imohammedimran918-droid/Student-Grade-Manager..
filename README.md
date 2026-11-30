@@ -1,4 +1,4 @@
-Student Grade Manager – Day 2 Assignment
+Student Grade Manager
 
 Project Overview
 
