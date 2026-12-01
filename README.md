@@ -75,7 +75,7 @@ Assignment Details
 
 Program: Python Programming
 
-Assignment: Day 2 – Student Grade Manager
+Assignment: Student Grade Manager
 
 Level: Beginner
 
